@@ -74,10 +74,15 @@ LocalStorage – Persistent high score
 
 ## 📂 Project Structure
 tic-tac-toe/
+
 │
+
 ├── index.html        # Main HTML file
+
 ├── style.css         # Styling and animations
+
 ├── script.js         # Game logic and functionality
+
 └── README.md         # Project documentation
 
 ## 📸 Screenshots
@@ -89,4 +94,5 @@ tic-tac-toe/
 ## 👩‍💻 Author
 
 Akriti Srivastav
+
 Frontend Developer
